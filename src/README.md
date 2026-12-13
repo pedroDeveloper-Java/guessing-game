@@ -23,13 +23,21 @@ This application generates a random integer between 1 and 10 and challenges the 
 - Java Development Kit (JDK) 8 or higher.
 
 ## How to Run
+## How to Run
 
-1. Clone this repository or download the source files.
-2. Open a terminal in the project directory and compile the Java files:
+1. Clone this repository:
+   ```bash
+   git clone https://github.com
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd guessing-game
+   ```
+3. Compile the Java files:
    ```bash
    javac Main.java Guess.java
    ```
-3. Run the compiled program:
+4. Run the application:
    ```bash
    java Main
    ```
