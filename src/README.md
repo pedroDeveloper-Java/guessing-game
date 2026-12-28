@@ -6,6 +6,7 @@ A simple command-line number guessing game developed in Java.
 
 This application generates a random integer between 1 and 10 and challenges the user to guess it. After each attempt, the program provides hints indicating whether the target number is greater or smaller than the user's input until the correct number is found.
 
+
 ## Features
 
 - Random number generation between 1 and 10 using `java.util.Random`.
