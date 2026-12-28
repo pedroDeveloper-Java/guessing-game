@@ -25,7 +25,6 @@ This application generates a random integer between 1 and 10 and challenges the 
 
 ## How to Run
 ## How to Run
-
 1. Clone this repository:
    ```bash
    git clone https://github.com/pedroDeveloper-java/guessing-game.git
