@@ -44,6 +44,7 @@ This application generates a random integer between 1 and 10 and challenges the 
 
 ## Example Usage
 
+
 ```text
 Enter a number from 1-10: 5
 The random number is greater than it.
